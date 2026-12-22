@@ -4,6 +4,10 @@ El stack de programación con agentes de **Alto Valle Technologies** ([altovalle
 
 Construido desde la norma v7 de Lauren Tan (SpaceXAI), con su charla y el LIVE de Matt Pocock como fuentes principales. Es una adaptación fiel a ese método: todavía no es la fábrica en producción ni una copia de sistemas internos de SpaceXAI, que no son públicos.
 
+## Mención especial: Proyecto Oracle
+
+Un agradecimiento especial a **Segtem**, autor de la suite [Oracle en PyPI](https://pypi.org/project/oracle-factory/) ([oracle-factory](https://pypi.org/project/oracle-factory/), [oracle-metalenguaje](https://pypi.org/project/oracle-metalenguaje/), [oracle-task](https://pypi.org/project/oracle-task/), [oracle-clue](https://pypi.org/project/oracle-clue/) y [oracle-mcp](https://pypi.org/project/oracle-mcp/)), la implementación determinista de referencia de este stack. Su integración en Alto Valle Agent Stack cuenta con la autorización de su autor, gestionada directamente por Alto Valle Technologies. El detalle de la integración está en `03-verificacion/oracle.md`, y el flujo completo de trabajo, en `FLUJO.md`.
+
 ## Qué es
 
 Un orden de trabajo completo para programar con agentes: qué se define primero, cómo se organiza el código, qué se automatiza y qué queda para juicio humano. Cada corrección permanente se vuelve una comprobación automática, no una línea más de texto: «make that a deterministic check instead of adding another line to your rules» [F1 · 6:02].
