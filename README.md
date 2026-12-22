@@ -1,6 +1,6 @@
 # Alto Valle Agent Stack
 
-El stack de programación con agentes de **Alto Valle Technologies** ([altovalletechnologies.com](https://altovalletechnologies.com)). Es el modo oficial de trabajo para programar con agentes en la empresa, y la puerta de entrada para quienes se suman al proyecto.
+El stack de programación con agentes de **Alto Valle Technologies** ([altovalletechnologies.com](https://altovalletechnologies.com)). Es el modo oficial de trabajo para programar con agentes en la empresa, publicado como open source para que cualquier persona o empresa lo haga suyo: fork, copia y uso libre, sin costo.
 
 Construido desde la norma v7 de Lauren Tan (SpaceXAI), con su charla y el LIVE de Matt Pocock como fuentes principales. Es una adaptación fiel a ese método: todavía no es la fábrica en producción ni una copia de sistemas internos de SpaceXAI, que no son públicos.
 
@@ -18,9 +18,9 @@ Un orden de trabajo completo para programar con agentes: qué se define primero,
 6. Medir entrega, retrabajo, reversiones y costo de verificación (`06-metricas/`).
 7. Minar las propias correcciones para crear skills de recall (`07-skills/`).
 
-## Para quienes se suman
+## Cómo usarlo
 
-Lean primero `CONTRIBUTING.md`. En resumen: cada tarea empieza con su preflight, ningún secreto entra al código, cada cambio cierra con evidencia y las puertas de un solo sentido las aprueba siempre una persona.
+Hagan un fork o copien el repositorio y adáptenlo a su contexto: ese es el uso previsto, y la licencia MIT lo permite a personas y empresas por igual, sin costo. Este repo oficial no recibe cambios de terceros: cada fork es una copia propia, con su propio historial. La guía de uso está en `USO.md`. En resumen: cada tarea empieza con su preflight, ningún secreto entra al código, cada cambio cierra con evidencia y las puertas de un solo sentido las aprueba siempre una persona.
 
 ## Verificación rápida
 
