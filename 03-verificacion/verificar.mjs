@@ -12,6 +12,7 @@ const requeridos = [
   "00-norma/origen.md",
   "01-preflight/preflight.md",
   "02-entorno/feature-map.md",
+  "03-verificacion/oracle.md",
   "04-agentes/roles.md",
   "05-evidencia/plantilla-evidencia.md",
   "06-metricas/metricas.md",

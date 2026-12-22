@@ -12,7 +12,7 @@ Un orden de trabajo completo para programar con agentes: qué se define primero,
 
 1. Responder el preflight y declarar las puertas de un solo sentido (`01-preflight/`). Sin esto no hay autonomía.
 2. Dejar el entorno como ingrediente: mapa de funcionalidades y prohibiciones (`02-entorno/`).
-3. Convertir lo repetitivo en una CLI determinista (`03-verificacion/`). Lo mecánico va a código; el juicio queda en el modelo.
+3. Convertir lo repetitivo en una CLI determinista (`03-verificacion/`). Lo mecánico va a código; el juicio queda en el modelo. La implementación de referencia adoptada es la suite Oracle en PyPI (factory, metalenguaje, task, clue, mcp): ver `03-verificacion/oracle.md`.
 4. Asignar roles de cocina: chef, jefe de gabinete y sous-chefs (`04-agentes/`).
 5. Cerrar cada tarea con evidencia y revisión por muestreo (`05-evidencia/`).
 6. Medir entrega, retrabajo, reversiones y costo de verificación (`06-metricas/`).

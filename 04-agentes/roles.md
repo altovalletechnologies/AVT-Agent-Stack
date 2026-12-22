@@ -17,3 +17,7 @@ Metáfora rectora: «Michelin kitchen instead of the software factory» [F10 · 
 ## Regla de triage
 
 Al agente de triage no se le pide arreglar primero: «I don't actually tell it to fix the issue first. I tell it to append it to a document» [F10 · 45:50]. Primero registrar y agrupar; después, arreglar una sola vez lo que era lo mismo.
+
+## Herramientas Oracle por rol
+
+Detalle completo en `03-verificacion/oracle.md`. En corto: el Jefe de Gabinete registra con oracle-task, el Constructor produce evidencia con el sensor que una persona aprobó, y el Juez valida el informe con Clue y juzga con las medidas de oracle-metalenguaje. Oracle automatiza lo mecánico; la spec, el sensor, los hallazgos y el cierre los aprueba siempre una persona.
